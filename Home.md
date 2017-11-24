@@ -1,3 +1,3 @@
 Welcome to the MusicTools wiki!
 
-Efforts towards Artificial Composer# 
+# Efforts towards Artificial Composer
