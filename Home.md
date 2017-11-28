@@ -10,13 +10,14 @@ Horizontal component is how individual tones are structured in harmonies as well
 Vertical component is the overall structure of the musical piece, i.e. how the piece is composed of parts and how these parts are related.
 
 # Efforts towards Computational Music Analysis
-It will find the shortest grammar for the composition.
+The software will have the following features:
+- It will find the shortest grammar for the composition and depict the composition graphically as a DAG (Direct Acyclic Graph).
 
-It assumes fugal-like compositions where each channel plays one and no more than one tone at time.
+- It assumes fugal-like compositions where each channel plays one and no more than one tone at time.
 
-It allows users to modify the parts and replay the modified composition.
+- It allows users to modify the parts and replay the modified composition.
 
-It can analyse multiple compositions at once. This virtually allows analysis of entire corpus and retrieving some interesting stats on composerss
+- It can analyse multiple compositions at once. This virtually allows analysis of entire corpus and retrieving some interesting stats on composerss
 
 Future work includes:
 - Non-fugal compositions e.g. pieces for piano where voices are vague
