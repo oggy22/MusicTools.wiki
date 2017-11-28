@@ -17,7 +17,9 @@ The software will have the following features:
 
 - It allows users to modify the parts and replay the modified composition.
 
-- It can analyse multiple compositions at once. This virtually allows analysis of entire corpus and retrieving some interesting stats on composerss
+- It can analyse multiple compositions at once. This virtually allows analysis of entire corpus and retrieving some interesting stats on composers. For example what is the most common two-measure phrase used by Bach.
+
+- Phrases are resilient to vertical and horizontal (and both) inversions.
 
 Future work includes:
 - Non-fugal compositions e.g. pieces for piano where voices are vague
