@@ -16,6 +16,6 @@ It assumes fugal-like compositions where each channel plays one and no more than
 
 It allows users to modify the parts and replay the modified composition.
 
-Future work:
-- Non-fugal compositions
-- Harmony analysis
+Future work includes:
+- Non-fugal compositions e.g. pieces for piano where voices are vague
+- Harmony/Vertical analysis
