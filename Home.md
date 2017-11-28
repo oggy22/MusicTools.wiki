@@ -16,6 +16,9 @@ It assumes fugal-like compositions where each channel plays one and no more than
 
 It allows users to modify the parts and replay the modified composition.
 
+It can analyse multiple compositions at once. This virtually allows analysis of entire corpus and retrieving some interesting stats on composerss
+
 Future work includes:
 - Non-fugal compositions e.g. pieces for piano where voices are vague
 - Harmony/Vertical analysis
+- Being able to analyze 3rd Rachmaninoff concerto
