@@ -22,7 +22,7 @@ The software will have the following features:
 - Phrases are resilient to vertical and horizontal (and both) inversions.
 
 Future work includes:
-- Non-fugal compositions e.g. pieces for piano where voices are vague
+- Non-fugal compositions e.g. pieces for piano where voices are fuzzy
 - Harmony/Vertical analysis
 - Being able to analyze 3rd Rachmaninoff concerto
 
