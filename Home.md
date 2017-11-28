@@ -26,8 +26,8 @@ Future work includes:
 - Harmony/Vertical analysis
 - Being able to analyze 3rd Rachmaninoff concerto
 
-## Proposed algotihm for music analysis
-The proposed algorithm is based on the smallest grammar problem, but with a slightly different objective. As our intent is not compression here we must not be goverened by its rules. Therefore the objective is, roughly, to find as many cross-similarities as possible, rather than to minimize overall cost of storing the rules.
+## Proposed algorithm for music analysis
+The proposed algorithm is based on the smallest grammar problem, but with a slightly different objective. As our intent is not compression here we must not be governed by its rules. Therefore the objective is, roughly, to find as many cross-similarities as possible, rather than to minimize overall cost of storing the rules.
 
 The musical piece is represented as a set of strings each representing a single voice (or instrument or track). The first step is to identify the longest substring occurring more than once in any of the given strings, possibly in a same string. Once its identified, the substring is added to the string set and its occurrences (at least two) are substituted with a symbolic reference to the newly added string. The process is then repeated on the augmented set of strings. The process is done when no such a string can be found.
 
