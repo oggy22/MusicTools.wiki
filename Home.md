@@ -27,13 +27,16 @@ Future work includes:
 - Being able to analyze 3rd Rachmaninoff concerto
 
 ## Proposed algotihm for music analysis
-The proposed algorithm is based on the smallest grammar problem, but with a slightly different objective. As our intent is not compression here we must not be goverened by its rules. The objective is, roughly, to find as many cross-similarities as possible.
+The proposed algorithm is based on the smallest grammar problem, but with a slightly different objective. As our intent is not compression here we must not be goverened by its rules. Therefore the objective is, roughly, to find as many cross-similarities as possible, rather than to minimize overall cost of storing the rules.
 
-The musical piece is represented as a set of strings each representing a single voice (or instrument or track). The first step is to identify the longest substring occurring at least twice in any of the given strings, possibly in a same string. Once its identified, the substring is added to the string set and its occurances (at least two) are substituted with the reference to the newly added string. The process is then repeated on the augmented set of strings.
+The musical piece is represented as a set of strings each representing a single voice (or instrument or track). The first step is to identify the longest substring occurring more than once in any of the given strings, possibly in a same string. Once its identified, the substring is added to the string set and its occurrences (at least two) are substituted with a symbolic reference to the newly added string. The process is then repeated on the augmented set of strings. The process is done when no such a string can be found.
 
-At the end the set of strings contains possibly numerous new strings representing 
+At the end, the set of strings contains possibly numerous new strings representing musical phrases which repeat.
 
-Identifying tune similarities is not that trivial as identifying repeating sub-string in a string. Tunes are deemed equal if they are transposably equal in any diatonic scale.
+Identifying tune similarities is not that trivial as identifying repeating sub-strings in a string. Tunes are deemed equal if they are transposably equal in a diatonic scale. Diatonic scales of interest are:
+- Major/minor
+- Harmonic minor
+- Melodic minor
 
 Example:
 T1 = abcabc
@@ -50,3 +53,4 @@ T2 = R2R2
 R1 = R2c
 R2 = ab
 
+No more substitutions can be found.
