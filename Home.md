@@ -33,10 +33,12 @@ The musical piece is represented as a set of strings each representing a single 
 
 At the end, the set of strings contains possibly numerous new strings representing musical phrases which repeat.
 
-Identifying tune similarities is not that trivial as identifying repeating sub-strings in a string. Tunes are deemed equal if they are transposably equal in a diatonic scale. Diatonic scales of interest are:
+Identifying tune similarities is not trivial as identifying repeating sub-strings in a string. Tunes are deemed equal if they are transposably equal in a diatonic scale. Diatonic scales of interest are:
 - Major/minor
 - Harmonic minor
 - Melodic minor
+
+Sections may be also chromatically equal which is stronger than diatonic equality.
 
 Example:
 T1 = abcabc
