@@ -54,3 +54,9 @@ R1 = R2c
 R2 = ab
 
 No more substitutions can be found.
+
+## Applications of the algorithm
+Applications can be numerous:
+- detailed analysis of a musical piece
+- analysis of corpus, e.g. part of entirety of composer's work
+- finding similarities between two musical pieces
