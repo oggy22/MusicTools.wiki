@@ -55,6 +55,11 @@ R2 = ab
 
 No more substitutions can be found.
 
+### Possible parameters to the algorithm:
+- bool: recognize harmonical/vertical inversions
+- bool: recognize temporal/horizontal inversions
+- the resolution for parts e.g. bar, 4th, 8th etc.
+
 ## Applications of the algorithm
 Applications can be numerous:
 - detailed analysis of a musical piece
