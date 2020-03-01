@@ -64,6 +64,6 @@ No more substitutions can be found.
 
 ## Applications of the algorithm
 Applications can be numerous:
-- detailed analysis of a musical piece
-- analysis of corpus, e.g. part of entirety of composer's work
+- detailed analysis of a musical piece and identifying recurring motifs
+- analysis of corpus, e.g. part of entirety of composer's work and finding similarities 
 - finding similarities between two musical pieces
